@@ -1,0 +1,42 @@
+# Documents
+*.docx
+*.pdf
+*.pptx
+
+# Image assets, except circuit diagrams and photos
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+*.webp
+!docs/rangkaian_esp32_hd.png
+!docs/rangkaian_esp32_hd.svg
+!asset screnshoot/rangkaian real.jpeg
+!asset screnshoot/rangkaian real diuji memutar potensio.jpeg
+
+# Build outputs and caches
+**/build/
+firmware/.pio/
+**/__pycache__/
+*.py[cod]
+/arduino_ide/invalid_test.bin
+
+# Logs and packet captures
+*.pcapng
+logs/
+LAPORAN_BUKTI/01_logs_csv/
+LAPORAN_BUKTI/02_captures_wireshark/
+test_results/*.txt
+LAPORAN_BUKTI/03_grafik_dan_laporan_teks/*.txt
+PROYEK WORKSHOP MIKROPROSESOR DAN A.txt
+
+# Local secrets
+.env
+.env.*
+**/config.local.h
+**/secrets.h
+server/passwd.txt
+server/certs/*.key
+server/mosquitto_project.conf

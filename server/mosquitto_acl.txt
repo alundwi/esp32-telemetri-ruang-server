@@ -1,0 +1,16 @@
+# Topic Access Control List (ACL) Mosquitto untuk Proyek Telemetri Ruang Server
+
+# Node ruang server hanya boleh menulis telemetry/status/ack dan membaca command miliknya
+user ama_node
+topic write pens/ama/resilient/SERVER01/telemetry
+topic write pens/ama/resilient/SERVER01/status
+topic write pens/ama/resilient/SERVER01/ack
+topic read pens/ama/resilient/SERVER01/command
+
+# Operator / monitor Python memiliki akses penuh pada namespace pens/ama/#
+user ama_operator
+topic readwrite pens/ama/#
+
+# Akun tamu untuk pengujian penolakan ACL pada topik ruang server
+user guest_user
+topic read pens/ama/public/#
